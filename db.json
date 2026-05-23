@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "male",
+      "role": "jobseeker",
+      "dob": "2026-05-12",
+      "id": "YrdAtn14xsg"
+    }
+  ],
+  "jobPosts": [],
+  "notifications": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

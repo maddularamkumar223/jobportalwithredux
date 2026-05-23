@@ -5,7 +5,7 @@ const NavProfile = ({ data }) => {
     <>
       {data.map((value) => {
         return (
-          <li>
+          <li key={value.name}>
             <NavLink to={value.path}>{value.name}</NavLink>
           </li>
         );

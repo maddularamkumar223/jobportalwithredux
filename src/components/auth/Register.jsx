@@ -1,6 +1,8 @@
 import { useState } from "react";
 import Form from "./Form";
 import Style from "./Form.module.css";
+import { useDispatch } from "react-redux";
+import { addUser } from "./../../apiCalls/UserApi";
 
 const Register = () => {
   let [userDetails, setUserDetails] = useState({
@@ -51,6 +53,8 @@ const Register = () => {
       state: dob,
     },
   ];
+
+  let dispatch = useDispatch();
   let handleChange = (e) => {
     let { value, name } = e.target;
     setUserDetails({ ...userDetails, [name]: value });
@@ -58,7 +62,31 @@ const Register = () => {
 
   let handleSubmit = (e) => {
     e.preventDefault();
-    console.log(userDetails);
+    if (
+      name === "" ||
+      email === "" ||
+      password === "" ||
+      confirmPassword === "" ||
+      mobileNo === "" ||
+      gender === "" ||
+      role === "" ||
+      dob === ""
+    ) {
+      alert("Fill All The Fields");
+    } else if (password !== confirmPassword) {
+      alert("Password Mismatch");
+    } else {
+      let details = {
+        name: name,
+        email: email,
+        password: password,
+        mobileNo: mobileNo,
+        gender: gender,
+        role: role,
+        dob: dob,
+      };
+      dispatch(addUser(details));
+    }
   };
   return (
     <>

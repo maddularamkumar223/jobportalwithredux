@@ -12,11 +12,11 @@ const Profile = () => {
     },
     {
       name: "sign in",
-      path: "#",
+      path: "/",
     },
     {
       name: "log in",
-      path: "#",
+      path: "/login",
     },
   ];
   return (

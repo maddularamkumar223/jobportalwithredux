@@ -20,7 +20,7 @@ const Navigation = () => {
     },
     {
       name: "add the job",
-      path: "#",
+      path: "/addToJob",
     },
   ];
   return (

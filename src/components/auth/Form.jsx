@@ -1,11 +1,9 @@
-import React from "react";
-
 const Form = ({ data, handleChange }) => {
   return (
     <>
       {data.map((value) => {
         return (
-          <aside>
+          <aside key={value.name}>
             <label htmlFor={value.name}>{value.name}</label>
             <input
               type={value.type}

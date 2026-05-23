@@ -3,9 +3,14 @@ import App from "./App";
 import { RouterProvider } from "react-router-dom";
 import Route from "./routes/Route";
 import "../global.css";
+import { Provider } from "react-redux";
+import store from "./store/Store";
 
 createRoot(document.getElementById("root")).render(
-  <RouterProvider router={Route}>
-    <App />
-  </RouterProvider>,
+  <Provider store={store}>
+    <RouterProvider router={Route}>
+      <App />
+    </RouterProvider>
+    ,
+  </Provider>,
 );
