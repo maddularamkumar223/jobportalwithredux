@@ -1,0 +1,36 @@
+.form {
+  border: solid;
+  height: 70%;
+  width: 80%;
+  padding: 10px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  flex-direction: column;
+}
+
+.form label {
+  display: block;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 10px 0px;
+  text-transform: capitalize;
+}
+.form input {
+  width: 80%;
+  border-radius: 20px;
+  padding: 10px;
+}
+.form input[type="radio"] {
+  width: 30px;
+}
+.form button {
+  width: 50%;
+  padding: 10px;
+  background-color: navy;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 20px;
+}
