@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Form from "./Form";
 import Style from "./Form.module.css";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import { addUser } from "./../../apiCalls/UserApi";
+import { useNavigate } from "react-router-dom";
 
 const Register = () => {
   let [userDetails, setUserDetails] = useState({
@@ -88,6 +89,15 @@ const Register = () => {
       dispatch(addUser(details));
     }
   };
+
+  let response = useSelector((state) => state.user.addResponse);
+  let navigate = useNavigate();
+  useEffect(() => {
+    if (response === 201) {
+      alert("Registration Done");
+      navigate("/login");
+    }
+  }, [response]);
   return (
     <>
       <aside>

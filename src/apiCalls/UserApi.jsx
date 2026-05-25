@@ -10,7 +10,7 @@ export let addUser = createAsyncThunk("users/addUser", async (data) => {
     body: JSON.stringify(data),
   });
 
-  let value = response.json();
+  let value = response.status;
   return value;
 });
 

@@ -1,4 +1,6 @@
+import { useSelector } from "react-redux";
 import NavProfile from "./NavProfile";
+import { NavLink } from "react-router-dom";
 
 const Navigation = () => {
   let navData = [
@@ -18,14 +20,15 @@ const Navigation = () => {
       name: "my network",
       path: "#",
     },
-    {
-      name: "add the job",
-      path: "/addToJob",
-    },
   ];
+  let singleUser = useSelector((state) => state.user.singleUser);
+  console.log(singleUser);
   return (
     <ul>
       <NavProfile data={navData} />
+      {singleUser?.role === "hiring" && (
+        <NavLink to="/addToJob">Add To Job</NavLink>
+      )}
       <li>
         <input type="search" placeholder="Search Your Job" />
       </li>

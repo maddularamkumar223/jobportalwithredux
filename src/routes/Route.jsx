@@ -3,6 +3,8 @@ import Layout from "../components/layout/Layout";
 import Register from "../components/auth/Register";
 import Login from "./../components/auth/Login";
 import AddToJob from "../components/jobPost/AddToJob";
+import HomePage from "../components/homePage/HomePage";
+import MyProfile from "../components/myProfile/MyProfile";
 
 let Route = createBrowserRouter([
   {
@@ -20,6 +22,14 @@ let Route = createBrowserRouter([
       {
         path: "/addToJob",
         element: <AddToJob />,
+      },
+      {
+        path: "/homePage",
+        element: <HomePage />,
+      },
+      {
+        path: "/myProfile",
+        element: <MyProfile />,
       },
     ],
   },

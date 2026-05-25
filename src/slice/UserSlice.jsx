@@ -11,7 +11,24 @@ let initialState = {
 let userSlice = createSlice({
   name: "users",
   initialState,
-  reducers: [],
+  reducers: {
+    login: (state, action) => {
+      let filterSingleUser = state.users.find(
+        (value) =>
+          value.email === action.payload.email &&
+          value.password === action.payload.password,
+      );
+      if (filterSingleUser === undefined) {
+        state.loading = true;
+        alert("User Not Found");
+      } else {
+        state.singleUser = filterSingleUser;
+      }
+    },
+    logout: (state) => {
+      state.singleUser = null;
+    },
+  },
   extraReducers: (builder) => {
     builder
       // ! Add User
@@ -39,4 +56,6 @@ let userSlice = createSlice({
       });
   },
 });
+
+export let { login, logout } = userSlice.actions;
 export default userSlice.reducer;

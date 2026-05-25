@@ -1,4 +1,6 @@
+import { useDispatch, useSelector } from "react-redux";
 import NavProfile from "./NavProfile";
+import { logout } from "../../slice/UserSlice";
 
 const Profile = () => {
   let profileData = [
@@ -8,8 +10,11 @@ const Profile = () => {
     },
     {
       name: "my profile",
-      path: "#",
+      path: "/myProfile",
     },
+  ];
+
+  let loginSignUp = [
     {
       name: "sign in",
       path: "/",
@@ -19,12 +24,18 @@ const Profile = () => {
       path: "/login",
     },
   ];
+
+  let singleUser = useSelector((state) => state.user.singleUser);
+  let dispatch = useDispatch();
   return (
     <ul>
       <NavProfile data={profileData} />
-      <li>
-        <button>logout</button>
-      </li>
+      {singleUser !== null && (
+        <li>
+          <button onClick={() => dispatch(logout())}>logout</button>
+        </li>
+      )}
+      {singleUser === null && <NavProfile data={loginSignUp} />}
     </ul>
   );
 };

@@ -9,6 +9,46 @@
       "role": "jobseeker",
       "dob": "2026-05-12",
       "id": "YrdAtn14xsg"
+    },
+    {
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-05-13",
+      "id": "AIG-J_4Nx5U"
+    },
+    {
+      "name": "Vikarm",
+      "email": "vikaram@gmail.com",
+      "password": "123456",
+      "mobileNo": "123456",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-05-04",
+      "id": "JLmf5yzOmK0"
+    },
+    {
+      "name": "Ramya",
+      "email": "ramya@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "female",
+      "role": "hiring",
+      "dob": "2026-04-27",
+      "id": "-raWnD2ysX0"
+    },
+    {
+      "name": "Kumari",
+      "email": "kumari@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "female",
+      "role": "hiring",
+      "dob": "2026-05-12",
+      "id": "clCaEhrYugo"
     }
   ],
   "jobPosts": [],
