@@ -1,8 +1,22 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Form from "../auth/Form";
 import Style from "../auth/Form.module.css";
+import { useDispatch, useSelector } from "react-redux";
+import { addJob } from "../../apiCalls/JobPost";
+import { useNavigate } from "react-router-dom";
+import { responseCodeChange } from "../../slice/JobPostSlice";
 
 const AddToJob = () => {
+  let dispatch = useDispatch();
+  let singleUser = useSelector((state) => state?.user?.singleUser);
+  let responseCode = useSelector((state) => state?.jobs?.responseCode);
+  let navigate = useNavigate();
+  useEffect(() => {
+    if (responseCode === 201) {
+      navigate("/homepage");
+      dispatch(responseCodeChange());
+    }
+  }, [responseCode]);
   let [jobDetails, setJobDetails] = useState({
     title: "",
     description: "",
@@ -53,13 +67,24 @@ const AddToJob = () => {
       state: location,
     },
   ];
+
   let handleChange = (e) => {
     let { value, name } = e.target;
     setJobDetails({ ...jobDetails, [name]: value });
   };
   let handleSubmit = (e) => {
     e.preventDefault();
-    console.log(jobDetails);
+    if (
+      (title === "" || description === "" || experience === "" || skills === "",
+      company_name === "" || salary === "" || location === "")
+    ) {
+      alert("Fill All The Fields");
+    } else {
+      if (singleUser !== null) {
+        let details = { ...jobDetails, userId: singleUser.id };
+        dispatch(addJob(details));
+      }
+    }
   };
   let descriptionCss = {
     width: "80%",

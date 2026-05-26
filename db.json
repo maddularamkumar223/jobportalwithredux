@@ -51,7 +51,107 @@
       "id": "clCaEhrYugo"
     }
   ],
-  "jobPosts": [],
+  "jobPosts": [
+    {
+      "title": "Full Stack Developer",
+      "description": "Need Flexible For Any Language And Any Domain Need Flexible For Any Language And Any Domain Need Flexible For Any Language And Any DomainNeed Flexible For Any Language And Any Domain",
+      "experience": "2 years",
+      "skills": "Any",
+      "company_name": "Google",
+      "salary": "50 lpa",
+      "location": "Banglore",
+      "userId": "clCaEhrYugo",
+      "id": "YMGnt7Ynno4"
+    },
+    {
+      "title": "Frontend Developer",
+      "description": "Redux will be advantage",
+      "experience": "Fresher",
+      "skills": "Html, Css, js, React Js, Bootstrap",
+      "company_name": "Wipro",
+      "salary": "4 lpa",
+      "location": "Hyd",
+      "userId": "clCaEhrYugo",
+      "id": "paN7x88CJ_o"
+    },
+    {
+      "title": "Backend Developer",
+      "description": "Framework Is Advantage",
+      "experience": "1 years",
+      "skills": "Any Backend Language",
+      "company_name": "TCS",
+      "salary": "6 lpa",
+      "location": "Hyd",
+      "userId": "AIG-J_4Nx5U",
+      "id": "PlPOAwKC3-Q"
+    },
+    {
+      "title": "dfas",
+      "description": "asdfsaf",
+      "experience": "asfs",
+      "skills": "sdfsa",
+      "company_name": "dfadsf",
+      "salary": "asdfasd",
+      "location": "sdfsa",
+      "userId": "AIG-J_4Nx5U",
+      "id": "RUTDQ4Um424"
+    },
+    {
+      "title": "dsfsdasdf",
+      "description": "dsfsdaffds",
+      "experience": "sefsef",
+      "skills": "sdfsdf",
+      "company_name": "sdfdsaf",
+      "salary": "adsfdsf",
+      "location": "dsfdsfs",
+      "userId": "AIG-J_4Nx5U",
+      "id": "Ti5w6uO-HrE"
+    },
+    {
+      "title": "sddfsad",
+      "description": "dfds",
+      "experience": "sdfds",
+      "skills": "adfsd",
+      "company_name": "sdfdsf",
+      "salary": "sdfsa",
+      "location": "sdfsa",
+      "userId": "AIG-J_4Nx5U",
+      "id": "wFk3NUncSuo"
+    },
+    {
+      "title": "zdgfdfsg",
+      "description": "dsfsd",
+      "experience": "dsfgdsg",
+      "skills": "fdgdsf",
+      "company_name": "sdfdsf",
+      "salary": "sdfsda",
+      "location": "sdfsd",
+      "userId": "AIG-J_4Nx5U",
+      "id": "LIojKFRh21E"
+    },
+    {
+      "title": "sdsd",
+      "description": "asdfsd",
+      "experience": "2 years",
+      "skills": "Any",
+      "company_name": "dssdfd",
+      "salary": "dsdsa",
+      "location": "asfsd",
+      "userId": "AIG-J_4Nx5U",
+      "id": "vMVztUaGdOc"
+    },
+    {
+      "title": "cdsvd",
+      "description": "dsaffds",
+      "experience": "dfdsadf",
+      "skills": "sadfds",
+      "company_name": "sadfds",
+      "salary": "adsfsa",
+      "location": "dsfasdf",
+      "userId": "clCaEhrYugo",
+      "id": "C5d20J7llcU"
+    }
+  ],
   "notifications": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

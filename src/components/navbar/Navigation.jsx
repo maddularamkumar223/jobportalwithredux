@@ -6,7 +6,7 @@ const Navigation = () => {
   let navData = [
     {
       name: "home",
-      path: "#",
+      path: "/homePage",
     },
     {
       name: "companies",
