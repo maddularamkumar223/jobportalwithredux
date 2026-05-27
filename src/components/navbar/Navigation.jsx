@@ -10,7 +10,7 @@ const Navigation = () => {
     },
     {
       name: "companies",
-      path: "#",
+      path: "/companies",
     },
     {
       name: "job posts",
@@ -18,7 +18,7 @@ const Navigation = () => {
     },
     {
       name: "my network",
-      path: "#",
+      path: "/myNetwork",
     },
   ];
   let singleUser = useSelector((state) => state.user.singleUser);

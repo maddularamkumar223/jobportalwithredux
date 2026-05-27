@@ -1,0 +1,27 @@
+.companies {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 90%;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.companies p {
+  font-size: 42px;
+  font-weight: 500;
+  border: solid;
+  border-radius: 20px;
+  box-shadow: 5px 6px 5px gray;
+  padding: 15px;
+}
+
+.companies p:nth-child(even) {
+  color: yellow;
+}
+.companies p:nth-child(odd) {
+  color: red;
+}
+.companies p:hover {
+  transform: scale(1.3);
+}

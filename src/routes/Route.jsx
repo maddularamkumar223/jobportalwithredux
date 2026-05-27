@@ -6,6 +6,8 @@ import AddToJob from "../components/jobPost/AddToJob";
 import HomePage from "../components/homePage/HomePage";
 import MyProfile from "../components/myProfile/MyProfile";
 import ViewSingleJob from "../components/jobPost/ViewSingleJob";
+import Companies from "../components/companies/Companies";
+import Mynetwork from "../components/myNetwork/Mynetwork";
 
 let Route = createBrowserRouter([
   {
@@ -33,8 +35,16 @@ let Route = createBrowserRouter([
         element: <MyProfile />,
       },
       {
-        path: "/singleJob",
+        path: "/singleJob/:id",
         element: <ViewSingleJob />,
+      },
+      {
+        path: "/companies",
+        element: <Companies />,
+      },
+      {
+        path: "/myNetwork",
+        element: <Mynetwork />,
       },
     ],
   },

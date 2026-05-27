@@ -63,12 +63,12 @@ const HomePage = () => {
             <p style={pCss}>Salary: {value.salary}</p>
             <p style={pCss}>
               Description: {value.description.slice(0, 40)}{" "}
-              <Link to="/singleJob">view more ...</Link>
+              <Link to={`/singleJOb/${value.id}`}>view more ...</Link>
             </p>
             <button
               style={buttonCss}
               onClick={() => {
-                navigate("/singleJOb");
+                navigate(`/singleJOb/${value.id}`);
               }}
             >
               Apply
