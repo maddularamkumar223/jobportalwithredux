@@ -1,56 +1,5 @@
 {
-  "users": [
-    {
-      "name": "Ram",
-      "email": "ram@gmail.com",
-      "password": "123456",
-      "mobileNo": "1234567890",
-      "gender": "male",
-      "role": "jobseeker",
-      "dob": "2026-05-12",
-      "id": "YrdAtn14xsg"
-    },
-    {
-      "name": "Ravi",
-      "email": "ravi@gmail.com",
-      "password": "123456",
-      "mobileNo": "1234567890",
-      "gender": "male",
-      "role": "hiring",
-      "dob": "2026-05-13",
-      "id": "AIG-J_4Nx5U"
-    },
-    {
-      "name": "Vikarm",
-      "email": "vikaram@gmail.com",
-      "password": "123456",
-      "mobileNo": "123456",
-      "gender": "male",
-      "role": "hiring",
-      "dob": "2026-05-04",
-      "id": "JLmf5yzOmK0"
-    },
-    {
-      "name": "Ramya",
-      "email": "ramya@gmail.com",
-      "password": "123456",
-      "mobileNo": "1234567890",
-      "gender": "female",
-      "role": "hiring",
-      "dob": "2026-04-27",
-      "id": "-raWnD2ysX0"
-    },
-    {
-      "name": "Kumari",
-      "email": "kumari@gmail.com",
-      "password": "123456",
-      "mobileNo": "1234567890",
-      "gender": "female",
-      "role": "hiring",
-      "dob": "2026-05-12",
-      "id": "clCaEhrYugo"
-    }
-  ],
+  "users": [],
   "jobPosts": [
     {
       "title": "Full Stack Developer",
@@ -60,7 +9,7 @@
       "company_name": "Google",
       "salary": "50 lpa",
       "location": "Banglore",
-      "userId": "clCaEhrYugo",
+      "userId": null,
       "id": "YMGnt7Ynno4"
     },
     {
@@ -71,7 +20,7 @@
       "company_name": "Wipro",
       "salary": "4 lpa",
       "location": "Hyd",
-      "userId": "clCaEhrYugo",
+      "userId": null,
       "id": "paN7x88CJ_o"
     },
     {
@@ -82,7 +31,7 @@
       "company_name": "TCS",
       "salary": "6 lpa",
       "location": "Hyd",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "PlPOAwKC3-Q"
     },
     {
@@ -93,7 +42,7 @@
       "company_name": "dfadsf",
       "salary": "asdfasd",
       "location": "sdfsa",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "RUTDQ4Um424"
     },
     {
@@ -104,7 +53,7 @@
       "company_name": "sdfdsaf",
       "salary": "adsfdsf",
       "location": "dsfdsfs",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "Ti5w6uO-HrE"
     },
     {
@@ -115,7 +64,7 @@
       "company_name": "sdfdsf",
       "salary": "sdfsa",
       "location": "sdfsa",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "wFk3NUncSuo"
     },
     {
@@ -126,7 +75,7 @@
       "company_name": "sdfdsf",
       "salary": "sdfsda",
       "location": "sdfsd",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "LIojKFRh21E"
     },
     {
@@ -137,7 +86,7 @@
       "company_name": "dssdfd",
       "salary": "dsdsa",
       "location": "asfsd",
-      "userId": "AIG-J_4Nx5U",
+      "userId": null,
       "id": "vMVztUaGdOc"
     },
     {
@@ -148,7 +97,7 @@
       "company_name": "sadfds",
       "salary": "adsfsa",
       "location": "dsfasdf",
-      "userId": "clCaEhrYugo",
+      "userId": null,
       "id": "C5d20J7llcU"
     },
     {
@@ -159,7 +108,7 @@
       "company_name": "Google",
       "salary": "50 lpa",
       "location": "Hyd",
-      "userId": "clCaEhrYugo",
+      "userId": null,
       "id": "yj2ba0HYJpw"
     }
   ],

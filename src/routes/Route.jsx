@@ -8,6 +8,7 @@ import MyProfile from "../components/myProfile/MyProfile";
 import ViewSingleJob from "../components/jobPost/ViewSingleJob";
 import Companies from "../components/companies/Companies";
 import Mynetwork from "../components/myNetwork/Mynetwork";
+import EditProfile from "../components/myProfile/EditProfile";
 
 let Route = createBrowserRouter([
   {
@@ -45,6 +46,10 @@ let Route = createBrowserRouter([
       {
         path: "/myNetwork",
         element: <Mynetwork />,
+      },
+      {
+        path: "/editForm/:id",
+        element: <EditProfile />,
       },
     ],
   },
