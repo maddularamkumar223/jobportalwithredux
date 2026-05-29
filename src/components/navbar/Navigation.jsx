@@ -1,6 +1,7 @@
-import { useSelector } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import NavProfile from "./NavProfile";
 import { NavLink } from "react-router-dom";
+import { setSearchItem } from "../../slice/JobFilterSlice";
 
 const Navigation = () => {
   let navData = [
@@ -22,7 +23,11 @@ const Navigation = () => {
     },
   ];
   let singleUser = useSelector((state) => state.user.singleUser);
-  console.log(singleUser);
+
+  let dispatch = useDispatch();
+  let handleSearch = (e) => {
+    dispatch(setSearchItem(e.target.value));
+  };
   return (
     <ul>
       <NavProfile data={navData} />
@@ -30,7 +35,11 @@ const Navigation = () => {
         <NavLink to="/addToJob">Add To Job</NavLink>
       )}
       <li>
-        <input type="search" placeholder="Search Your Job" />
+        <input
+          type="search"
+          placeholder="Search Your Job"
+          onChange={handleSearch}
+        />
       </li>
     </ul>
   );

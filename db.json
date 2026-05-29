@@ -1,5 +1,39 @@
 {
-  "users": [],
+  "users": [
+    {
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-05-12",
+      "id": "x23TACbSrrI",
+      "connections": []
+    },
+    {
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-05-05",
+      "connections": [],
+      "id": "FBnqvAtZS5w"
+    },
+    {
+      "name": "Kumari",
+      "email": "Kumari@gmail.com",
+      "password": "123456",
+      "mobileNo": "1234567890",
+      "gender": "female",
+      "role": "hiring",
+      "dob": "2026-05-05",
+      "connections": [],
+      "id": "VnrMdzXZvJw"
+    }
+  ],
   "jobPosts": [
     {
       "title": "Full Stack Developer",
@@ -112,6 +146,21 @@
       "id": "yj2ba0HYJpw"
     }
   ],
-  "notifications": [],
+  "notifications": [
+    {
+      "jobId": "PlPOAwKC3-Q",
+      "company_name": "TCS",
+      "role": "Backend Developer",
+      "userId": "x23TACbSrrI",
+      "id": "l7Xwk5N6gaQ"
+    },
+    {
+      "jobId": "YMGnt7Ynno4",
+      "company_name": "Google",
+      "role": "Full Stack Developer",
+      "userId": "x23TACbSrrI",
+      "id": "PDiJ0mTvSik"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

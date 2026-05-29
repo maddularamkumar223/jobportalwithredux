@@ -6,7 +6,7 @@ const Profile = () => {
   let profileData = [
     {
       name: "notifications",
-      path: "#",
+      path: "/notifications",
     },
     {
       name: "my profile",

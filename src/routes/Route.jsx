@@ -9,6 +9,7 @@ import ViewSingleJob from "../components/jobPost/ViewSingleJob";
 import Companies from "../components/companies/Companies";
 import Mynetwork from "../components/myNetwork/Mynetwork";
 import EditProfile from "../components/myProfile/EditProfile";
+import NotificationsData from "../components/notifications/NotificationsData";
 
 let Route = createBrowserRouter([
   {
@@ -50,6 +51,10 @@ let Route = createBrowserRouter([
       {
         path: "/editForm/:id",
         element: <EditProfile />,
+      },
+      {
+        path: "/notifications",
+        element: <NotificationsData />,
       },
     ],
   },

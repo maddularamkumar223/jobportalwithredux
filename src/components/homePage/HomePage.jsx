@@ -7,10 +7,16 @@ const HomePage = () => {
   let jobs = useSelector((state) => state.jobs.jobs);
   let dispatch = useDispatch();
   let navigate = useNavigate();
+  let searchItem = useSelector((state) => state.jobFilter.searchItem);
+  console.log(searchItem);
   useEffect(() => {
     dispatch(fetchJobs());
   }, []);
 
+  let filterJobs = jobs?.filter((value) =>
+    value.company_name.toLowerCase().includes(searchItem.toLowerCase()),
+  );
+  console.log(filterJobs);
   let sectionCss = {
     display: "flex",
     justifyContent: "space-evenly",
@@ -48,9 +54,17 @@ const HomePage = () => {
   let strongCss = {
     fontSize: "25px",
   };
+
+  let filterJobsData = () => {
+    if (filterJobs?.length > 0) {
+      return filterJobs;
+    } else {
+      return jobs;
+    }
+  };
   return (
     <section style={sectionCss}>
-      {jobs?.map((value) => {
+      {filterJobsData()?.map((value) => {
         return (
           <article style={articleCss}>
             <p style={pCss}>

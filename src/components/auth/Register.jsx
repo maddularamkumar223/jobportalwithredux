@@ -85,6 +85,7 @@ const Register = () => {
         gender: gender,
         role: role,
         dob: dob,
+        connections: [],
       };
       dispatch(addUser(details));
     }
